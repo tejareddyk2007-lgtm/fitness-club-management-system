@@ -1,0 +1,46 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Gym Members</h2>
+
+<table>
+
+    <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Phone</th>
+        <th>Email</th>
+        <th>Plan</th>
+        <th>Action</th>
+    </tr>
+
+    {% for i in members %}
+
+    <tr>
+
+        <td>{{ i.name }}</td>
+        <td>{{ i.age }}</td>
+        <td>{{ i.gender }}</td>
+        <td>{{ i.phone }}</td>
+        <td>{{ i.email }}</td>
+        <td>{{ i.membership_plan }}</td>
+
+        <td>
+
+            <a href="/edit-member/{{ i.id }}/">Edit</a>
+
+            |
+
+            <a href="/delete-member/{{ i.id }}/">Delete</a>
+
+        </td>
+
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+{% endblock %}

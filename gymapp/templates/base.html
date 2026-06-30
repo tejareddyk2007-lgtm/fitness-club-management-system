@@ -1,0 +1,39 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Club Management</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>🏋️ Fitness Club Management System</h1>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/add-member/">Add Member</a>
+            <a href="/members/">View Members</a>
+        </nav>
+    </header>
+
+    <main>
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <footer>
+
+        <p>© 2026 Fitness Club Management System</p>
+
+    </footer>
+
+</body>
+</html>
